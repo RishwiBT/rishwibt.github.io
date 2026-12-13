@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rishwi Thimmaraju</title>
+<meta name="claude:search" content="A personal portfolio home page for Rishwi Thimmaraju, founder of RACE AI, who builds websites, AI chatbots and apps. Warm dark editorial page with his real photo in the hero, project cards showing real screenshots of the RACE AI, QuAIT and First Principles School websites and a concept homepage for Brymbo B&B, a background timeline with a lab photo, a film strip of his acting stills with links to his actor portfolios, and a contact section. Calm scroll and hover animations; works on phones and laptops.">
+<meta name="description" content="Rishwi Thimmaraju, founder of RACE AI, builds websites, AI chatbots and apps for founders and teams. Quantum information scientist (USC) and actor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#14100d;--bg2:#1b1612;--card:#201a15;--line:#352b22;
+  --ink:#f4ece2;--soft:#c2b5a6;--mute:#8e8275;
+  --warm:#f0a46b;--teal:#5fc9bd;--coral:#f2836b;--gold:#e9c46a;--plum:#c39bd3;--green:#8fcf8a;
+  --serif:"Instrument Serif",Georgia,serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.05;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.02;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(46px,8.4vw,96px)}
+h2{font-size:clamp(38px,5.6vw,64px)}
+h3{font-size:clamp(28px,3.2vw,38px)}
+em{font-style:italic}
+p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(18px,4.5vw,44px)}
+section{padding:clamp(72px,11vw,132px) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:18px}
+.eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
+.lead{color:var(--soft);font-size:clamp(17px,1.9vw,19px);max-width:58ch}
+a:focus-visible,button:focus-visible{outline:2px solid var(--warm);outline-offset:3px;border-radius:6px}
+
+/* progress + nav */
+#bar{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 0;transform:scaleX(0);background:linear-gradient(90deg,var(--warm),var(--coral));z-index:30}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.on{border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-family:var(--serif);font-size:26px;text-decoration:none;line-height:1}
+.logo i{color:var(--warm)}
+.links{display:flex;gap:28px;font-size:15px;color:var(--soft)}
+.links a{text-decoration:none;position:relative;transition:color .2s}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+.links a:hover{color:var(--ink)}
+.links a:hover::after{transform:scaleX(1);transform-origin:left}
+@media(max-width:780px){.links{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .3s var(--ease),background .3s,box-shadow .3s,border-color .3s;border:1px solid transparent}
+.btn.main{background:var(--warm);color:#21150c}
+.btn.main:hover{transform:translateY(-2px);box-shadow:0 14px 34px -14px var(--warm)}
+.btn.ghost{border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--soft);transform:translateY(-2px)}
+.btn.small{min-height:40px;padding:0 16px;font-size:14px}
+.btn svg{transition:transform .3s var(--ease)}
+.btn:hover svg{transform:translateX(3px)}
+
+/* hero */
+.hero{padding:clamp(28px,5vw,64px) 0 clamp(48px,7vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
+.founder{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border:1px solid var(--line);border-radius:999px;background:var(--bg2);font-size:14px;color:var(--soft);text-decoration:none;margin-bottom:26px;transition:border-color .3s}
+.founder:hover{border-color:var(--coral)}
+.founder b{color:var(--ink);font-weight:600}
+.founder .pulse{width:8px;height:8px;border-radius:50%;background:var(--coral);flex:none;animation:pulse 2.4s infinite;margin-left:6px}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--coral) 60%,transparent)}70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:inline-block;transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.loaded .hero h1 .ln span{transform:none}
+.hero h1 .ln:nth-child(2) span{transition-delay:.1s}
+.hero h1 .ln:nth-child(3) span{transition-delay:.2s}
+.hero h1 em{color:var(--warm)}
+.hero .lead{margin-top:26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.portrait{position:relative;justify-self:end;width:min(100%,430px);margin:0}
+.portrait .frame{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:var(--card);clip-path:inset(100% 0 0 0 round 22px);transition:clip-path 1.4s var(--ease) .25s}
+.loaded .portrait .frame{clip-path:inset(0 0 0 0 round 22px)}
+.portrait img{width:100%;height:118%;object-fit:cover;object-position:50% 30%;transform:translateY(var(--py,0px)) scale(1.04);will-change:transform}
+.portrait .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(20,16,13,.78));pointer-events:none}
+.portrait figcaption{position:absolute;left:18px;bottom:16px;right:18px;font-size:13px;color:var(--soft);z-index:2}
+.portrait figcaption b{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--ink);display:block;line-height:1.1}
+.portrait .stamp{position:absolute;top:-22px;left:-22px;width:104px;height:104px;z-index:3;color:var(--warm);animation:spin 26s linear infinite}
+.portrait .stamp text{font:600 10.5px var(--sans);letter-spacing:.22em;fill:currentColor;text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .portrait{justify-self:start;width:min(100%,380px);order:-1;margin:14px 0 6px 14px}
+  .portrait .frame{aspect-ratio:1/1.05}
+  .portrait .stamp{width:84px;height:84px;top:-16px;left:-14px}
+}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;background:var(--bg2)}
+.marquee .track{display:flex;gap:44px;width:max-content;animation:slide 38s linear infinite;font-family:var(--serif);font-size:clamp(24px,3vw,34px);color:var(--soft);white-space:nowrap}
+.marquee .track span{display:inline-flex;align-items:center;gap:44px}
+.marquee .track span::after{content:"✦";font-size:.5em;color:var(--warm)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* services */
+.svc-list{margin-top:48px;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1.3fr);gap:14px 28px;padding:30px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.svc .n{font-family:var(--serif);font-size:22px;color:var(--warm);font-style:italic}
+.svc h3{transition:transform .5s var(--ease)}
+.svc:hover h3{transform:translateX(8px)}
+.svc p{color:var(--soft)}
+.svc ul{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.svc li{font-size:13.5px;border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--soft)}
+@media(max-width:760px){.svc{grid-template-columns:40px minmax(0,1fr)}.svc>div:last-child{grid-column:2}}
+
+/* work */
+#work{background:linear-gradient(180deg,var(--bg) 0,var(--bg2) 18%,var(--bg2) 82%,var(--bg))}
+.projects{display:grid;gap:clamp(64px,9vw,120px);margin-top:clamp(48px,6vw,72px)}
+.proj{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,56px);align-items:center}
+.proj:nth-child(even){grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)}
+.proj:nth-child(even) .shot{order:2}
+@media(max-width:860px){.proj,.proj:nth-child(even){grid-template-columns:1fr}.proj:nth-child(even) .shot{order:0}}
+.shot{perspective:1200px;text-decoration:none;display:block}
+.browser{position:relative;border-radius:14px;overflow:hidden;background:#0f0c0a;border:1px solid var(--line);box-shadow:0 40px 80px -40px rgba(0,0,0,.85);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .6s var(--ease),box-shadow .6s}
+.shot:hover .browser{box-shadow:0 50px 90px -40px rgba(0,0,0,.9),0 0 0 1px color-mix(in srgb,var(--a) 45%,transparent)}
+.chrome{display:flex;align-items:center;gap:7px;height:34px;padding:0 14px;background:#1c1713;border-bottom:1px solid var(--line)}
+.chrome i{width:10px;height:10px;border-radius:50%;flex:none}
+.chrome i:nth-child(1){background:#e36a5a}.chrome i:nth-child(2){background:#e5b454}.chrome i:nth-child(3){background:#5fbf6b}
+.chrome .url{margin-left:12px;flex:1;max-width:280px;height:20px;border-radius:6px;background:#2a221c;font-size:11.5px;color:var(--mute);display:flex;align-items:center;padding:0 10px;overflow:hidden;white-space:nowrap}
+.viewport{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0f0c0a}
+.viewport img{width:100%;height:100%;object-fit:cover;object-position:top;transform:scale(1.02);clip-path:inset(0 0 100% 0);transition:clip-path 1.3s var(--ease),transform 1.2s var(--ease)}
+.proj.in .viewport img{clip-path:inset(0 0 0 0)}
+.shot:hover .viewport img{transform:scale(1.06)}
+.viewport .shine{position:absolute;inset:0;background:radial-gradient(500px circle at var(--x,50%) var(--y,0%),rgba(255,255,255,.12),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none}
+.shot:hover .shine{opacity:1}
+.accent{position:absolute;right:12px;bottom:12px;width:58px;height:58px;border-radius:15px;display:grid;place-items:center;color:var(--a);background:rgba(20,16,13,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid color-mix(in srgb,var(--a) 35%,transparent)}
+.accent svg{width:38px;height:38px;overflow:visible}
+.orb{transform-origin:24px 24px;animation:spin 7s linear infinite}
+.info .k{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--a)}
+.info .k small{letter-spacing:0;text-transform:none;font-weight:500;color:var(--mute);font-size:13px}
+.info h3{margin:14px 0}
+.info p{color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+.go{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:600;color:var(--a);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--a) 40%,transparent);padding-bottom:3px;transition:gap .3s var(--ease)}
+.go:hover{gap:12px}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,88px);align-items:start}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+.lab{margin-top:34px;display:flex;gap:16px;align-items:center}
+.lab .ph{width:112px;height:112px;border-radius:18px;overflow:hidden;flex:none;border:1px solid var(--line)}
+.lab .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.lab:hover .ph img{transform:scale(1.08)}
+.lab p{font-size:14.5px;color:var(--mute)}
+.timeline{position:relative;padding-left:30px}
+.timeline::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:var(--line)}
+.timeline .fill{position:absolute;left:6px;top:8px;width:1px;height:calc(var(--p,1)*(100% - 16px));background:linear-gradient(var(--green),var(--teal))}
+.step{position:relative;padding:4px 0 30px}
+.step::before{content:"";position:absolute;left:-29px;top:11px;width:11px;height:11px;border-radius:50%;background:var(--bg);border:1.5px solid var(--green);transition:background .4s}
+.step.in::before{background:var(--green)}
+.step b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(23px,2.4vw,28px);line-height:1.15}
+.step span{color:var(--mute);font-size:15px}
+
+/* actor */
+.actor{background:var(--bg2);overflow:hidden}
+.actor .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.strip{display:flex;gap:16px;margin-top:44px;padding:0 clamp(18px,4.5vw,44px) 8px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:clamp(18px,4.5vw,44px);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+@media(min-width:1290px){.strip{padding-left:calc((100vw - 1200px)/2 + 44px)}}
+.strip::-webkit-scrollbar{display:none}
+.still{flex:none;width:clamp(210px,24vw,290px);scroll-snap-align:start;margin:0}
+.still .im{aspect-ratio:3/4;border-radius:16px;overflow:hidden;background:var(--card);transform:translateY(var(--sy,0px))}
+.still img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:saturate(.92);transition:transform 1s var(--ease),filter .6s}
+.still:hover img{transform:scale(1.05);filter:saturate(1.05)}
+.still figcaption{margin-top:12px;font-size:14px;color:var(--mute)}
+.still figcaption b{color:var(--ink);font-weight:500}
+.still.poster{width:clamp(250px,30vw,350px)}
+.still.poster .im{aspect-ratio:4/5}
+.hint{font-size:13px;color:var(--mute);display:none}
+@media(max-width:860px){.hint{display:block}}
+.a-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
+@media(max-width:760px){.a-links{grid-template-columns:1fr}}
+.a-card{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 22px;border:1px solid var(--line);border-radius:16px;text-decoration:none;background:var(--bg);transition:border-color .3s,transform .4s var(--ease)}
+.a-card:hover{border-color:var(--plum);transform:translateY(-3px)}
+.a-card b{display:block;font-weight:600}
+.a-card small{color:var(--mute);font-size:14px}
+.a-card svg{color:var(--plum);flex:none;transition:transform .3s var(--ease)}
+.a-card:hover svg{transform:translate(3px,-3px)}
+
+/* contact */
+.contact h2{font-size:clamp(46px,8vw,104px);max-width:14ch}
+.contact h2 em{color:var(--warm)}
+.contact .lead{margin-top:22px}
+.mail{margin-top:18px;color:var(--mute);font-size:14px}
+footer{border-top:1px solid var(--line);padding:28px 0 36px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  .hero h1 .ln span{transform:none}
+  .portrait .frame,.viewport img{clip-path:none!important}
+  .portrait img,.still .im,.browser{transform:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top">Rishwi<i>.</i></a>
+  <div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">Background</a><a href="#actor">On screen</a></div>
+  <a class="btn main small" href="#contact">Start a project</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <a class="founder rv" href="https://raceai.tech" target="_blank" rel="noopener"><span class="pulse"></span><span><b>Founder of RACE AI</b> · also building QuAIT</span></a>
+    <h1><span class="ln"><span>I build websites,</span></span><span class="ln"><span>AI chatbots and</span></span><span class="ln"><span><em>apps that work.</em></span></span></h1>
+    <p class="lead rv">I'm Rishwi Thimmaraju, an engineer in Hyderabad with a master's in quantum information science from USC and a background at IBM Quantum. I design, build and launch fast, good-looking products for founders and teams in the U.S. and Europe.</p>
+    <div class="cta rv">
+      <a class="btn main" href="#contact">Start a project
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn ghost" href="#work">See my work</a>
+    </div>
+  </div>
+  <figure class="portrait">
+    <svg class="stamp" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="c" d="M50 50m-38 0a38 38 0 1 1 76 0a38 38 0 1 1-76 0"/></defs><text><textPath href="#c">Engineer · Founder · Actor · </textPath></text><circle cx="50" cy="50" r="4" fill="currentColor"/></svg>
+    <div class="frame"><img id="heroImg" src="assets/rishwi-hero.webp" alt="Rishwi Thimmaraju in a black shirt, seated under a red spotlight beside a vintage boombox" width="960" height="1200" fetchpriority="high"></div>
+    <figcaption><b>Rishwi Thimmaraju</b>Hyderabad, working worldwide</figcaption>
+  </figure>
+</div></header>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Websites</span><span>AI chatbots</span><span>Web apps</span><span>Dashboards</span><span>AI research tools</span><span>Landing pages</span>
+  <span>Websites</span><span>AI chatbots</span><span>Web apps</span><span>Dashboards</span><span>AI research tools</span><span>Landing pages</span>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <p class="eyebrow rv" style="color:var(--warm)">What I build</p>
+  <h2 class="rv">From an idea to a <em>live product</em></h2>
+  <div class="svc-list" id="svcList"></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <p class="eyebrow rv" style="color:var(--teal)">Selected work</p>
+  <h2 class="rv">Things I've built</h2>
+  <p class="lead rv" style="margin-top:18px">Three live products I run, plus a concept homepage I designed for a Cotswolds B&amp;B. These are their real home pages; open any one to see the real thing.</p>
+  <div class="projects" id="projects"></div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <div>
+    <p class="eyebrow rv" style="color:var(--green)">Background</p>
+    <h2 class="rv">An engineer who also trained as a <em>scientist</em></h2>
+    <p class="lead rv" style="margin-top:20px">I studied computer science, then quantum information science, and worked on quantum software before building my own AI products. Clients get careful engineering and a clear, honest view of what AI can and can't do for them.</p>
+    <div class="lab rv"><div class="ph"><img src="assets/rishwi-lab.webp" alt="Rishwi in a quantum computing lab" width="460" height="460" loading="lazy"></div><p>In the lab. The same patience for detail goes into every product I ship.</p></div>
+  </div>
+  <div class="timeline" id="timeline"><div class="fill"></div></div>
+</div></section>
+
+<section class="actor" id="actor">
+  <div class="wrap head">
+    <div>
+      <p class="eyebrow rv" style="color:var(--plum)">Also on screen</p>
+      <h2 class="rv">I'm an <em>actor</em> too</h2>
+      <p class="lead rv" style="margin-top:18px">Lead roles in two Telugu films. Same care for detail, different stage.</p>
+    </div>
+    <p class="hint">Swipe for more</p>
+  </div>
+  <div class="strip" id="strip"></div>
+  <div class="wrap"><div class="a-links" id="aLinks"></div></div>
+</section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <p class="eyebrow rv" style="color:var(--warm)">Let's work together</p>
+  <h2 class="rv">Have something <em>in mind?</em></h2>
+  <p class="lead rv">Tell me what you want to build and by when. I reply with a plan and a quote.</p>
+  <div class="cta rv" id="contactCta"></div>
+  <p class="mail rv" id="mailLine"></p>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© <span id="yr"></span> Rishwi Thimmaraju</span>
+  <span><a href="https://github.com/RishwiBT">GitHub</a> · <a href="https://www.linkedin.com/in/rishwi/">LinkedIn</a> · <a href="https://www.imdb.com/name/nm13479870/">IMDb</a></span>
+</div></footer>
+
+<script>
+{
+  // Contact email for clients: fill this in, e.g. 'name@example.com'
+  const EMAIL = 'rishwibtofficial@gmail.com';
+  const LINKEDIN = 'https://www.linkedin.com/in/rishwi/';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></svg>';
+
+  const services = [
+    ['Websites','Fast, responsive sites that look good on every phone and laptop and are easy to update.',['Company and product sites','Landing pages that convert','Portfolios and personal brands']],
+    ['AI chatbots','Assistants trained on your own content that answer customers, qualify leads or help your team.',['Customer support bots','Website and WhatsApp assistants','Internal knowledge helpers']],
+    ['Apps and dashboards','Web apps with sign-in, payments and data, from first version to launch.',['SaaS products and MVPs','Admin dashboards','AI-powered tools']]
+  ];
+  document.getElementById('svcList').innerHTML = services.map((s,n)=>`
+    <div class="svc rv" style="transition-delay:${n*90}ms">
+      <span class="n">0${n+1}</span><h3>${s[0]}</h3>
+      <div><p>${s[1]}</p><ul>${s[2].map(x=>`<li>${x}</li>`).join('')}</ul></div>
+    </div>`).join('');
+
+  // small accent marks kept from the first version
+  const marks = {
+    race:`<svg viewBox="0 0 48 48"><path d="M4 36 C14 36 16 16 26 18 S36 30 44 10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="26" cy="18" r="3" fill="currentColor"/><circle cx="44" cy="10" r="3" fill="currentColor"/></svg>`,
+    quait:`<svg viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.6" opacity=".85"><ellipse cx="24" cy="24" rx="20" ry="7"/><ellipse cx="24" cy="24" rx="20" ry="7" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="20" ry="7" transform="rotate(-60 24 24)"/></g><circle cx="24" cy="24" r="3.4" fill="currentColor"/><g class="orb"><circle cx="44" cy="24" r="2.4" fill="currentColor"/></g></svg>`,
+    brymbo:`<svg viewBox="0 0 48 48"><circle cx="36" cy="12" r="5" fill="currentColor" opacity=".55"/><path d="M10 40V24l12-10 12 10v16z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><rect x="19" y="30" width="6" height="10" rx="3" fill="currentColor"/><path d="M4 40h40" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>`,
+    fps:`<svg viewBox="0 0 48 48"><g fill="currentColor">${[0,1,2].map(i=>`<rect x="${2+i*16}" y="12" width="12" height="24" rx="3" opacity="${i===1?1:.35}"/>`).join('')}</g><path d="M21.5 20l6 4-6 4z" fill="#14100d"/></svg>`
+  };
+  const work = [
+    {id:'race', k:'RACE AI', role:'Founder', a:'var(--coral)', img:'assets/shot-race.webp', g:'raceai.tech', u:'https://raceai.tech',
+     h:'An all in one <em>AI research</em> workspace',
+     d:'Answers cited to real papers, LaTeX writing, Python and a live map of your field, all inside one project. Live with paid plans, a desktop app for Mac and Windows, and its own admin dashboard.',
+     c:['AI product','SaaS','Payments','Desktop app']},
+    {id:'quait', k:'QuAIT', role:'My company', a:'var(--teal)', img:'assets/shot-quait.webp', g:'thequait.com', u:'https://thequait.com',
+     h:'Quantum and <em>artificial intelligence</em> technologies',
+     d:'Two frontiers of computation, one company: Signal for AI tools and agents that ship today, and Coherence for quantum applications built for the machines that are coming.',
+     c:['AI','Quantum','Web platform']},
+    {id:'fps', k:'First Principles School', role:'Built and run', a:'var(--gold)', img:'assets/shot-fps.webp', g:'firstprinciplesschool.com', u:'https://firstprinciplesschool.com',
+     h:'A free <em>open university</em>',
+     d:'The world\'s best free lectures in one place, from MIT, Stanford, Harvard and 3Blue1Brown, in a Netflix-style library with 60-second reels.',
+     c:['Education','Streaming UI','Content']},
+    {id:'brymbo', k:'Brymbo B&amp;B', role:'Concept homepage', a:'var(--green)', img:'assets/shot-brymbo.webp', g:'poetic-torrone-d6a053.netlify.app', u:'https://poetic-torrone-d6a053.netlify.app', go:'See the live concept',
+     h:'A calm homepage for a <em>Cotswolds B&amp;B</em>',
+     d:'A concept redesign for a family-run bed and breakfast near Chipping Campden: honey stone and moss green, a sunrise to moonrise day and night switch, rooms and rates, drive times and a simple three-step booking enquiry.',
+     c:['Website redesign','Hospitality','Booking flow']}
+  ];
+  document.getElementById('projects').innerHTML = work.map(w=>`
+    <article class="proj" style="--a:${w.a}">
+      <a class="shot" href="${w.u}" target="_blank" rel="noopener" aria-label="Open ${w.g}">
+        <div class="browser">
+          <div class="chrome"><i></i><i></i><i></i><span class="url">${w.g}</span></div>
+          <div class="viewport"><img src="${w.img}" alt="Home page of ${w.k}" width="1280" height="800" loading="lazy"><div class="shine"></div>
+            <span class="accent" aria-hidden="true">${marks[w.id]}</span></div>
+        </div>
+      </a>
+      <div class="info">
+        <span class="k rv">${w.k} <small>${w.role}</small></span>
+        <h3 class="rv">${w.h}</h3>
+        <p class="rv">${w.d}</p>
+        <div class="chips rv">${w.c.map(x=>`<span>${x}</span>`).join('')}</div>
+        <a class="go rv" href="${w.u}" target="_blank" rel="noopener">${w.go||('Visit '+w.g)} ${arrow}</a>
+      </div>
+    </article>`).join('');
+
+  const steps = [
+    ['Founder, RACE AI and QuAIT','Building AI products, 2025 to now'],
+    ['Quantum software engineer','NeoQuortex'],
+    ['M.S. Quantum Information Science','University of Southern California, 2025'],
+    ['Research intern, IBM Quantum','Summer 2024'],
+    ['B.Tech Computer Science','Anurag University, 2018 to 2022']
+  ];
+  const tl = document.getElementById('timeline');
+  tl.insertAdjacentHTML('beforeend', steps.map(s=>`<div class="step rv"><b>${s[0]}</b><span>${s[1]}</span></div>`).join(''));
+
+  const stills = [
+    ['assets/krishna-poster.webp','Poster for Krishna Gaadu Ante Oka Range','<b>Krishna Gaadu Ante Oka Range</b> · lead','poster'],
+    ['assets/still-spotlight.webp','Rishwi in a leather jacket under a spotlight','Portfolio still'],
+    ['assets/still-rooftop.webp','Rishwi in an orange polo on a rooftop','Portfolio still'],
+    ['assets/still-pensive.webp','Rishwi seated, looking away from the camera','Portfolio still'],
+    ['assets/still-denim.webp','Rishwi in a blue shirt by a brick wall','Portfolio still']
+  ];
+  document.getElementById('strip').innerHTML = stills.map((s,n)=>`
+    <figure class="still rv ${s[3]||''}" style="transition-delay:${n*80}ms"><div class="im"><img src="${s[0]}" alt="${s[1]}" loading="lazy"></div><figcaption>${s[2]}</figcaption></figure>`).join('');
+
+  const actor = [
+    ['Personal portfolio','Roles, training and looks','https://rishwibt.github.io/RishwiT-Actor-Portfolio/'],
+    ['Showreel and gallery','Second portfolio site','https://rishwibt.github.io/Rishwi-Actor-Portfolio/'],
+    ['IMDb','Film credits','https://www.imdb.com/name/nm13479870/']
+  ];
+  document.getElementById('aLinks').innerHTML = actor.map((a,n)=>`
+    <a class="a-card rv" href="${a[2]}" target="_blank" rel="noopener" style="transition-delay:${n*90}ms"><span><b>${a[0]}</b><small>${a[1]}</small></span>${arrow}</a>`).join('');
+
+  const cta = document.getElementById('contactCta');
+  const mailLine = document.getElementById('mailLine');
+  if (EMAIL) {
+    cta.innerHTML = `<a class="btn main" href="mailto:${EMAIL}?subject=Project%20enquiry">Email me</a><a class="btn ghost" href="${LINKEDIN}" target="_blank" rel="noopener">Message on LinkedIn</a>`;
+    mailLine.textContent = EMAIL;
+  } else {
+    cta.innerHTML = `<a class="btn main" href="${LINKEDIN}" target="_blank" rel="noopener">Message me on LinkedIn</a>`;
+    mailLine.textContent = 'Email address coming soon.';
+  }
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // load-in
+  requestAnimationFrame(()=>requestAnimationFrame(()=>document.documentElement.classList.add('loaded')));
+
+  // reveals
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }, {threshold:.14, rootMargin:'0px 0px -40px 0px'}) : null;
+  for (const el of document.querySelectorAll('.rv,.proj')) io ? io.observe(el) : el.classList.add('in');
+
+  // scroll-linked: progress bar, nav, hero parallax, timeline fill, strip drift
+  const nav = document.getElementById('nav'), bar = document.getElementById('bar');
+  const heroImg = document.getElementById('heroImg'), fill = tl.querySelector('.fill');
+  const ims = [...document.querySelectorAll('.still .im')];
+  let ticking = false;
+  const frame = () => {
+    ticking = false;
+    const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    nav.classList.toggle('on', y > 8);
+    bar.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+    if (reduce) return;
+    heroImg.style.setProperty('--py', `${Math.min(y, 900) * -0.09}px`);
+    const r = tl.getBoundingClientRect();
+    const p = Math.max(0, Math.min(1, (innerHeight * .7 - r.top) / r.height));
+    fill.style.setProperty('--p', p.toFixed(3));
+    ims.forEach((el,i) => {
+      const b = el.getBoundingClientRect();
+      if (b.bottom < 0 || b.top > innerHeight) return;
+      const c = (b.top + b.height / 2 - innerHeight / 2) / innerHeight;
+      el.style.setProperty('--sy', `${c * (i % 2 ? 18 : -18)}px`);
+    });
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, {passive:true});
+  addEventListener('resize', frame); frame();
+
+  // gentle tilt on project screenshots (mouse only)
+  if (finePointer && !reduce) {
+    for (const s of document.querySelectorAll('.shot')) {
+      const b = s.querySelector('.browser'), v = s.querySelector('.viewport');
+      s.addEventListener('pointermove', e => {
+        const r = s.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width - .5, py = (e.clientY - r.top) / r.height - .5;
+        b.style.setProperty('--ry', `${px * 6}deg`); b.style.setProperty('--rx', `${py * -5}deg`);
+        const vr = v.getBoundingClientRect();
+        v.style.setProperty('--x', `${e.clientX - vr.left}px`); v.style.setProperty('--y', `${e.clientY - vr.top}px`);
+      });
+      s.addEventListener('pointerleave', () => { b.style.setProperty('--ry','0deg'); b.style.setProperty('--rx','0deg'); });
+    }
+  }
+}
+</script>
+</body>
+</html>
